@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Work Sans", sans-serif;
+
+  --color-ink: #0f172a;
+  --color-paper: #f8fafc;
+  --color-accent: #4f46e5;
+  --color-surface: #ffffff;
+  
+  --shadow-hard: 4px 4px 0px 0px var(--color-ink);
+  --shadow-hard-sm: 2px 2px 0px 0px var(--color-ink);
+  --shadow-hard-lg: 8px 8px 0px 0px var(--color-ink);
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .btn-neo {
+    @apply px-6 py-3 font-bold text-white bg-indigo-600 border-2 border-slate-900 transition-all;
+    box-shadow: 4px 4px 0px 0px #0f172a;
+  }
+  
+  .btn-neo:hover {
+    @apply translate-x-[2px] translate-y-[2px];
+    box-shadow: 2px 2px 0px 0px #0f172a;
+  }
+
+  .btn-neo:active {
+    @apply translate-x-[4px] translate-y-[4px];
+    box-shadow: 0px 0px 0px 0px #0f172a;
+  }
+
+  .card-neo {
+    @apply bg-white border-2 border-slate-900 p-6;
+    box-shadow: 6px 6px 0px 0px #0f172a;
+  }
+}

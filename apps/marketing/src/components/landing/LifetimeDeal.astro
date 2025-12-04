@@ -1,0 +1,18 @@
+---
+import { lifetimeDeal } from '../../data/landing';
+---
+<div class="w-full bg-slate-900 text-white py-3 px-4 border-b-2 border-slate-900 flex justify-center items-center text-sm md:text-base font-bold tracking-wide relative overflow-hidden group cursor-pointer">
+  <!-- Moving gradient background effect on hover -->
+  <div class="absolute inset-0 bg-indigo-600 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out z-0"></div>
+  
+  <div class="relative z-10 flex items-center gap-2">
+    <span class="text-indigo-400 group-hover:text-white transition-colors">WAIT!</span>
+    <span>{lifetimeDeal.message}</span>
+    <span class="hidden sm:inline opacity-70 font-normal ml-2">({lifetimeDeal.totalUsers - lifetimeDeal.currentUsers} spots left)</span>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor" class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform">
+      <path stroke-linecap="square" stroke-linejoin="miter" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+    </svg>
+  </div>
+  
+  <a href="#pricing" class="absolute inset-0 z-20" aria-label="Claim Lifetime Deal"></a>
+</div>

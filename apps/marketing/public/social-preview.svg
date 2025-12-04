@@ -1,0 +1,68 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Design System Tokens -->
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;display=swap');
+      .bg { fill: #f8fafc; }
+      .ink { fill: #0f172a; }
+      .white { fill: #ffffff; }
+      .accent { fill: #4f46e5; }
+      .alert { fill: #ef4444; }
+      .text-display { font-family: 'Space Grotesk', sans-serif; font-weight: 700; }
+    </style>
+    <!-- Hard Shadow Filter -->
+    <filter id="hard-shadow" x="0" y="0" width="200%" height="200%">
+      <feOffset result="offOut" in="SourceGraphic" dx="8" dy="8" />
+      <feColorMatrix result="matrixOut" in="offOut" type="matrix" values="0 0 0 0 0.06 0 0 0 0 0.09 0 0 0 0 0.16 0 0 0 1 0" />
+      <feBlend in="SourceGraphic" in2="matrixOut" mode="normal" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" class="bg" />
+  
+  <!-- Border -->
+  <rect x="20" y="20" width="1160" height="590" fill="none" stroke="#0f172a" stroke-width="8" />
+
+  <!-- Logo (Top Left) -->
+  <text x="80" y="100" class="text-display ink" font-size="48" letter-spacing="-2">PAYMENOW</text>
+
+  <!-- Main Content Container (Centered) -->
+  <g transform="translate(600, 315)">
+    
+    <!-- Hero Text -->
+    <text x="0" y="-60" class="text-display ink" font-size="120" text-anchor="middle" letter-spacing="-4" line-height="1">
+      <tspan x="0" dy="0">GET PAID.</tspan>
+      <tspan x="0" dy="110" class="accent">NO AWKWARDNESS.</tspan>
+    </text>
+
+  </g>
+
+  <!-- Visual Element: Invoice Card (Bottom Right, Rotated) -->
+  <g transform="translate(850, 400) rotate(-5)" filter="url(#hard-shadow)">
+    <!-- Card Body -->
+    <rect x="-150" y="-100" width="300" height="200" class="white" stroke="#0f172a" stroke-width="4" />
+    
+    <!-- Header -->
+    <rect x="-150" y="-100" width="300" height="50" class="bg" stroke="#0f172a" stroke-width="4" />
+    <text x="-130" y="-65" class="text-display ink" font-size="24">INVOICE #1024</text>
+    
+    <!-- Lines -->
+    <rect x="-130" y="-20" width="200" height="10" fill="#cbd5e1" />
+    <rect x="-130" y="10" width="260" height="10" fill="#cbd5e1" />
+    <rect x="-130" y="40" width="150" height="10" fill="#cbd5e1" />
+
+    <!-- Stamp -->
+    <g transform="translate(80, 50) rotate(-10)">
+      <rect x="-60" y="-20" width="120" height="40" class="alert" stroke="#0f172a" stroke-width="3" />
+      <text x="0" y="8" class="text-display white" font-size="20" text-anchor="middle">OVERDUE</text>
+    </g>
+  </g>
+
+  <!-- Tagline (Bottom Left) -->
+  <g transform="translate(80, 550)">
+    <rect x="0" y="-40" width="450" height="60" class="ink" />
+    <text x="20" y="0" class="text-display white" font-size="24">THE AI BAD COP FOR FREELANCERS</text>
+  </g>
+
+</svg>

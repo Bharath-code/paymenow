@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Allow specific AI bots
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# Disallow paths that are not meant for public indexing
+# Disallow: /admin/
+# Disallow: /private/
+
+Sitemap: https://paymenow.app/sitemap-index.xml

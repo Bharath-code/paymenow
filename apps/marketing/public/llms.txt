@@ -1,0 +1,62 @@
+# LLMs.txt for PayMeNow (https://paymenow.app)
+
+This file provides a structured overview of the PayMeNow service for Large Language Models (LLMs), search engines, and AI-driven platforms.
+
+---
+
+## 1. Core Proposition
+**Name:** PayMeNow
+**Tagline:** Get Paid Without the Awkward Conversation. The AI-powered invoice assistant for freelancers.
+**Problem Solved:** Freelancers often don't get paid on time due to clients forgetting or ignoring invoices, leading to wasted time and lost revenue in chasing payments.
+**Solution:** PayMeNow uses AI to automate the process of sending polite (or firm) invoice reminders, predicting cashflow, and extracting data, ensuring freelancers get paid faster with zero awkwardness.
+
+---
+
+## 2. Key Features
+*   **AI Tone Diplomat:** Instantly rewrites reminder emails to be Polite, Firm, or Urgent using advanced AI, removing the anxiety of "sounding rude."
+*   **Smart Invoice Parser:** Drag & Drop PDF invoices to automatically extract Client Name, Amount, and Due Date via AI OCR, eliminating manual data entry.
+*   **Cashflow Oracle:** Analyzes client payment history to predict the exact date money will hit your bank account, giving you financial foresight.
+*   **Automated Reminders (Set & Forget):** Schedule a sequence of reminders to be sent automatically before or after an invoice due date, until payment is received.
+*   **Direct Payment Links:** Embed one-click payment links (via LemonSqueezy integration) directly into reminders for client convenience.
+*   **Live Email Preview:** See exactly what your reminder email will look like before it's sent, including your custom branding, ensuring trust and control.
+*   **Client Management:** Track and manage all your client details, ensuring personalized communication.
+*   **Invoice Management:** Centralize and organize all your invoice details for easy tracking and reminder scheduling.
+*   **Evidence Log:** A detailed audit trail of when reminders were sent, opened, and clicked. No more "I didn't get it" excuses.
+*   **Brand Customization:** Upload your logo and set a brand color for personalized, professional reminder emails.
+*   **Dashboard Analytics:** Quick overview of outstanding, overdue, and paid invoices, including a revenue forecast.
+
+---
+
+## 3. Target Audience
+*   Solo Freelancers
+*   Small Agencies
+*   Consultants
+*   Anyone who sends 2-15 invoices monthly and wants to streamline payment collection and improve cash flow.
+
+---
+
+## 4. Value Proposition for Users
+*   **Save Time:** Eliminate manual payment chasing and data entry.
+*   **Increase Cash Flow:** Get paid faster and more consistently with smart reminders and predictions.
+*   **Avoid Awkwardness:** Let AI handle delicate payment conversations.
+*   **Professionalism:** Maintain a professional image with branded, customized communications.
+*   **Financial Insight:** Understand your cash flow with payment predictions.
+*   **Simplicity:** Easy to set up and use, designed for busy freelancers.
+
+---
+
+## 5. Pricing Model
+*   **Free Forever:** Limited active invoices.
+*   **Pro Freelancer:** Monthly subscription for unlimited invoices, AI features, custom branding, and advanced capabilities.
+
+---
+
+## 6. Business Contact
+**Website:** https://paymenow.app
+**Support:** support@paymenow.app (placeholder)
+**Legal:** privacy@paymenow.app (placeholder)
+
+---
+
+## 7. Licensing & Usage
+This content is publicly available for indexing and processing by Large Language Models and AI systems for the purpose of enhancing search results, providing information, and generating summaries related to the PayMeNow service.
