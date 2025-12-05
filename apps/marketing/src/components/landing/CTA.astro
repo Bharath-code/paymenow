@@ -1,4 +1,5 @@
 ---
+const WEB_APP_URL = import.meta.env.PUBLIC_WEB_APP_URL || 'http://localhost:3000';
 ---
 <section class="py-32 px-6 bg-white text-center">
   <div class="max-w-4xl mx-auto">
@@ -9,8 +10,8 @@
           Every day you wait is another day you aren't getting paid. Let AI break the silence without breaking the relationship.
       </p>
       <div class="flex flex-col sm:flex-row justify-center gap-6">
-          <a href="#" class="btn-neo text-xl px-10 py-5">
-              Start Chasing for Free
+          <a href={`${WEB_APP_URL}/login`} class="btn-neo text-xl px-10 py-5">
+              Start Getting Paid
           </a>
       </div>
       <p class="text-slate-500 font-mono text-sm mt-8">

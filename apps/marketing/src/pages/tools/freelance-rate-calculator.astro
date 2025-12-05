@@ -1,0 +1,107 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/landing/Navbar.astro';
+import Footer from '../../components/landing/Footer.astro';
+import CTA from '../../components/landing/CTA.astro';
+import FreelanceRateCalculatorReact from '../../components/tools/FreelanceRateCalculator';
+
+const title = "Freelance Rate Explorer | PayMeNow";
+const description = "Stop underpricing yourself. Calculate your ideal hourly and daily rate based on your annual income goals and expenses.";
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "PayMeNow Freelance Rate Explorer",
+  "description": description,
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "Calculate hourly rate from annual salary goal",
+    "Factor in business expenses",
+    "Account for vacation and weeks off"
+  ]
+};
+---
+
+<Layout title={title} description={description}>
+  <Navbar />
+  
+  <main class="pt-24 pb-16">
+    <!-- Hero -->
+    <section class="max-w-4xl mx-auto px-6 text-center mb-12">
+      <h1 class="text-4xl md:text-6xl font-black font-display text-slate-900 mb-6">
+        FREELANCE RATE <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-teal-500">EXPLORER</span>
+      </h1>
+      <p class="text-xl text-slate-600 max-w-2xl mx-auto">
+        What should you charge? Reverse engineer your rates from the lifestyle you want to live.
+      </p>
+    </section>
+
+    <!-- Tool -->
+    <section class="px-6 mb-24">
+      <FreelanceRateCalculatorReact client:load />
+    </section>
+
+    <!-- SEO & LLM Content Block -->
+    <section class="max-w-3xl mx-auto px-6 content-body">
+      <h2>How to Calculate Your Freelance Rate</h2>
+      <p>
+        Many freelancers simply guess their rate or copy their peers. This is a mistake. 
+        To build a sustainable business, you must calculate your rate based on your financial needs.
+      </p>
+      
+      <div class="bg-emerald-50 p-6 border-l-4 border-emerald-500 not-prose mb-8">
+        <h3 class="font-bold text-slate-900 mb-2 font-mono">The Formula:</h3>
+        <p class="font-mono text-slate-700 font-bold mb-2">
+            Min Hourly Rate = (Annual Goal + Annual Expenses) ÷ Billable Hours
+        </p>
+        <hr class="border-emerald-200 my-2" />
+        <ul class="list-disc pl-5 text-sm text-slate-600 space-y-1">
+            <li><strong>Annual Goal:</strong> The pre-tax income you want.</li>
+            <li><strong>Annual Expenses:</strong> Software, hardware, insurance, co-working.</li>
+            <li><strong>Billable Hours:</strong> (Hrs/Week × Weeks Working).</li>
+        </ul>
+      </div>
+
+      <h3>Why Billable Hours Matter</h3>
+      <p>
+        You cannot bill 40 hours a week. You need time for:
+      </p>
+      <ul>
+        <li>Marketing & Sales (finding clients)</li>
+        <li>Administration (invoicing, taxes)</li>
+        <li>Skill development (learning new tools)</li>
+        <li>Vacation & Sick days</li>
+      </ul>
+      <p>
+        Most successful freelancers only bill <strong>20-25 hours a week</strong>. If you calculate your rate based on 40 hours, you will end up earning half of what you expect.
+      </p>
+
+      <h3>Example Calculation</h3>
+      <p>
+        You want to earn <strong>$100,000</strong>. You have <strong>$5,000</strong> in expenses. 
+        You work <strong>25 billable hours/week</strong> and take <strong>4 weeks off</strong>.
+      </p>
+      <ul>
+        <li><strong>Total Revenue Needed:</strong> $105,000</li>
+        <li><strong>Total Hours:</strong> 25 hours × 48 weeks = 1,200 hours</li>
+        <li><strong>Hourly Rate:</strong> $105,000 ÷ 1,200 = <strong>$87.50/hr</strong></li>
+      </ul>
+
+      <p>
+        Once you know your rate, use <a href="/signup">PayMeNow</a> to invoice confidently and track every dollar.
+      </p>
+    </section>
+
+  </main>
+  
+  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+
+  <CTA />
+  <Footer />
+</Layout>

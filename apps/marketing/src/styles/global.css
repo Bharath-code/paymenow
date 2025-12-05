@@ -8,7 +8,7 @@
   --color-paper: #f8fafc;
   --color-accent: #4f46e5;
   --color-surface: #ffffff;
-  
+
   --shadow-hard: 4px 4px 0px 0px var(--color-ink);
   --shadow-hard-sm: 2px 2px 0px 0px var(--color-ink);
   --shadow-hard-lg: 8px 8px 0px 0px var(--color-ink);
@@ -21,7 +21,12 @@
     color: var(--color-ink);
   }
 
-  h1, h2, h3, h4, h5, h6 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     font-family: var(--font-display);
     letter-spacing: -0.02em;
   }
@@ -32,7 +37,7 @@
     @apply px-6 py-3 font-bold text-white bg-indigo-600 border-2 border-slate-900 transition-all;
     box-shadow: 4px 4px 0px 0px #0f172a;
   }
-  
+
   .btn-neo:hover {
     @apply translate-x-[2px] translate-y-[2px];
     box-shadow: 2px 2px 0px 0px #0f172a;
@@ -46,5 +51,96 @@
   .card-neo {
     @apply bg-white border-2 border-slate-900 p-6;
     box-shadow: 6px 6px 0px 0px #0f172a;
+  }
+
+  /* Neo-brutalist Typography for Rich Text */
+  .content-body {
+    @apply text-slate-700 leading-relaxed text-lg max-w-none;
+  }
+
+  .content-body h1,
+  .content-body h2,
+  .content-body h3,
+  .content-body h4 {
+    @apply font-black font-display text-slate-900 mt-12 mb-6 scroll-mt-24;
+    letter-spacing: -0.02em;
+  }
+
+  .content-body h1 {
+    @apply text-4xl md:text-5xl border-b-4 border-indigo-600 pb-4 inline-block;
+  }
+
+  .content-body h2 {
+    @apply text-3xl md:text-4xl;
+  }
+
+  .content-body h3 {
+    @apply text-2xl md:text-3xl;
+  }
+
+  .content-body h4 {
+    @apply text-xl font-bold;
+  }
+
+  .content-body p {
+    @apply mb-6;
+  }
+
+  .content-body ul {
+    @apply list-disc list-outside ml-6 mb-6 space-y-2;
+  }
+
+  .content-body ol {
+    @apply list-decimal list-outside ml-6 mb-6 space-y-2;
+  }
+
+  .content-body li {
+    @apply pl-2 marker:text-indigo-600 marker:font-bold;
+  }
+
+  .content-body a {
+    @apply text-indigo-600 font-bold underline decoration-2 underline-offset-2 hover:bg-indigo-50 hover:text-indigo-700 transition-colors;
+  }
+
+  .content-body blockquote {
+    @apply border-l-4 border-slate-900 bg-slate-50 p-6 my-8 font-medium italic text-slate-800;
+  }
+
+  .content-body strong {
+    @apply font-black text-slate-900;
+  }
+
+  .content-body code {
+    @apply font-mono text-sm bg-slate-100 px-1.5 py-0.5 rounded text-pink-600 font-bold;
+  }
+
+  .content-body pre {
+    @apply bg-slate-900 text-slate-100 p-6 rounded-none overflow-x-auto border-2 border-slate-900 shadow-hard-sm mb-8;
+  }
+}
+
+/* Accessibility: Focus indicators */
+@layer base {
+  *:focus-visible {
+    @apply outline-none ring-2 ring-indigo-600 ring-offset-2;
+  }
+
+  /* Neo-brutalist focus style for buttons */
+  .btn-neo:focus-visible,
+  button:focus-visible {
+    @apply ring-2 ring-white ring-offset-2 ring-offset-indigo-600;
+  }
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

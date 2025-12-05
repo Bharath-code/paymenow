@@ -1,0 +1,96 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/landing/Navbar.astro';
+import Footer from '../../components/landing/Footer.astro';
+import CTA from '../../components/landing/CTA.astro';
+import LateFeeCalculatorReact from '../../components/tools/LateFeeCalculator';
+
+const title = "Late Fee Calculator | PayMeNow";
+const description = "Calculate overdue invoice interest instantly. Generate professional late fee emails and get paid what you're owed.";
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "PayMeNow Late Fee Calculator",
+  "description": description,
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "Calculate simple or compound interest",
+    "Add administrative flat fees",
+    "Generate email templates"
+  ]
+};
+---
+
+<Layout title={title} description={description}>
+  <Navbar />
+  
+  <main class="pt-24 pb-16">
+    <!-- Hero -->
+    <section class="max-w-4xl mx-auto px-6 text-center mb-12">
+      <h1 class="text-4xl md:text-6xl font-black font-display text-slate-900 mb-6">
+        LATE FEE <span class="bg-indigo-600 text-white px-2">CALCULATOR</span>
+      </h1>
+      <p class="text-xl text-slate-600 max-w-2xl mx-auto">
+        Don't let them float on your cash. Calculate fair late fees and enforce your payment terms professionally.
+      </p>
+    </section>
+
+    <!-- Tool -->
+    <section class="px-6 mb-24">
+      <LateFeeCalculatorReact client:load />
+    </section>
+
+    <!-- SEO & LLM Content Block -->
+    <section class="max-w-3xl mx-auto px-6 content-body">
+      <h2>How Late Fees Are Calculated</h2>
+      <p>
+        This calculator uses the standard simple interest formula used by most freelance contracts.
+      </p>
+      
+      <div class="bg-slate-50 p-6 border-l-4 border-indigo-600 not-prose mb-8">
+        <h3 class="font-bold text-slate-900 mb-2 font-mono">Formula:</h3>
+        <p class="font-mono text-slate-700">Fee = (Invoice Amount) × (Daily Interest Rate) × (Days Overdue)</p>
+        <p class="text-sm text-slate-500 mt-2">
+            *Where Daily Rate = (Monthly Rate / 30)
+        </p>
+      </div>
+
+      <h3>Example Calculation</h3>
+      <p>
+        If a client owes you <strong>$1,000</strong> and is <strong>15 days late</strong>, with a <strong>1.5% monthly interest rate</strong>:
+      </p>
+      <ul>
+        <li><strong>Principal:</strong> $1,000</li>
+        <li><strong>Monthly Rate:</strong> 1.5% (0.015)</li>
+        <li><strong>Daily Rate:</strong> 0.05% (0.0005)</li>
+        <li><strong>Calculation:</strong> 1000 × 0.0005 × 15 = $7.50</li>
+      </ul>
+      <p>
+        So the late fee would be <strong>$7.50</strong>, making the new total <strong>$1,007.50</strong>.
+      </p>
+
+      <h3>Why Charge Late Fees?</h3>
+      <p>
+        Late fees aren't just about the money; they are about respect. They signal to clients that your deadlines are real and your business cash flow matters. 
+        Most large companies charge late fees automatically—freelancers should too.
+      </p>
+
+      <blockquote>
+        <strong>Tip:</strong> Always mention late fees in your initial contract. It's much harder to enforce them if you haven't agreed to them beforehand.
+      </blockquote>
+    </section>
+
+  </main>
+  
+  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+
+  <CTA />
+  <Footer />
+</Layout>

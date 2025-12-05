@@ -2,27 +2,41 @@
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/landing/Navbar.astro';
 import Hero from '../components/landing/Hero.astro';
-import LifetimeDeal from '../components/landing/LifetimeDeal.astro';
+import LifetimeBanner from '../components/landing/LifetimeBanner';
 import ValueProposition from '../components/landing/ValueProposition.astro';
 import AIFeatures from '../components/landing/AIFeatures.astro';
 import UtilityTools from '../components/landing/UtilityTools.astro';
 import CoreFoundation from '../components/landing/CoreFoundation.astro';
 import Testimonials from '../components/landing/Testimonials.astro';
-import Pricing from '../components/landing/Pricing.astro';
+import PricingTable from '../components/landing/PricingTable';
 import CTA from '../components/landing/CTA.astro';
+import TrustSignals from '../components/landing/TrustSignals.astro';
+import FAQ from '../components/landing/FAQ.astro';
 import Footer from '../components/landing/Footer.astro';
 ---
 
 <Layout title="The Bad Cop for your Freelance Business">
-  <LifetimeDeal />
+  <LifetimeBanner client:load />
   <Navbar />
   <Hero />
   <ValueProposition />
   <AIFeatures />
   <UtilityTools />
   <CoreFoundation />
+  <TrustSignals />
   <Testimonials />
-  <Pricing />
+  
+  <section id="pricing" class="py-24 px-6 bg-slate-900 text-white border-t-2 border-slate-900">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl md:text-5xl font-black mb-4 font-display">CHEAPER THAN 15 MINS OF YOUR TIME.</h2>
+      <p class="text-slate-400 mb-16 max-w-2xl mx-auto font-medium text-lg">
+        How much is your billable hour? If you spend even 30 minutes a month chasing payments, you're losing money.
+      </p>
+      <PricingTable client:visible />
+    </div>
+  </section>
+
+  <FAQ />
   <CTA />
   <Footer />
 </Layout>
