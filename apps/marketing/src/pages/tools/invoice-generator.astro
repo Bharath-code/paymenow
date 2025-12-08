@@ -1,0 +1,45 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/landing/Navbar.astro';
+import Footer from '../../components/landing/Footer.astro';
+import { InvoiceGenerator as InvoiceGeneratorApp } from '../../components/tools/invoice-generator/InvoiceGenerator';
+
+const title = "Free Invoice Generator | Create Professional Invoices PDF";
+const description = "Create and download professional PDF invoices for free. Customizable templates, auto-calculations, and branding options for freelancers and small businesses.";
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PayMeNow Invoice Generator",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": description
+};
+---
+
+<Layout title={title} description={description}>
+  <Navbar />
+  
+  <main class="pt-24 pb-16 bg-slate-50 min-h-screen">
+    <div class="max-w-7xl mx-auto px-6 mb-12 text-center">
+        <h1 class="text-4xl md:text-5xl font-black font-display text-slate-900 mb-4">
+            Free Invoice Generator
+        </h1>
+        <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+            Create professional invoices in seconds. No signup required. 100% Free.
+        </p>
+    </div>
+
+    <InvoiceGeneratorApp client:only="react" />
+
+  </main>
+
+  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+
+  <Footer />
+</Layout>
